@@ -1,0 +1,23 @@
+:root {
+  font-family: Inter, "Microsoft YaHei", system-ui, sans-serif;
+  color: #1d2939;
+  background: #f3f6fa;
+  --color-normal: #00b42a;
+  --color-warning: #ff7d00;
+  --color-critical: #f53f3f;
+  --el-color-success: #00b42a;
+  --el-color-warning: #ff7d00;
+  --el-color-danger: #f53f3f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 360px; }
+button, input { font: inherit; }
+a { color: inherit; text-decoration: none; }
+.el-dialog {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - var(--el-dialog-margin-top, 15vh) - 24px);
+}
+.el-dialog__header,
+.el-dialog__footer { flex: 0 0 auto; }
+.el-dialog__body { flex: 1 1 auto; min-height: 0; overflow-y: auto; }

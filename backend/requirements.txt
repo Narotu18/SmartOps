@@ -1,0 +1,12 @@
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+SQLAlchemy>=2.0.36,<2.1
+alembic>=1.14,<2.0
+PyMySQL>=1.1.1,<2.0
+cryptography>=44,<48
+ruff>=0.9,<1.0
+mypy>=1.14,<2.0
+httpx>=0.27,<1.0
+paramiko>=3.5,<5
+APScheduler>=3.10,<4
+bcrypt>=4,<6
